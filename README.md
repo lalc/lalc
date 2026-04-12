@@ -1,4 +1,4 @@
-## Hi, I'm Lal 👋
+## Lal Chandran - Bio👋
 
 Co-founder and CTO at [iGrant.io](https://igrant.io), based in Stockholm, Sweden. I work on EU Digital Identity Wallet infrastructure, verifiable credentials and consent, so that people and organisations actually own and control their data.
 
