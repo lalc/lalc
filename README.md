@@ -2,6 +2,8 @@
 
 Co-founder and CTO at [iGrant.io](https://igrant.io), based in Stockholm, Sweden. I work on EU Digital Identity Wallet infrastructure, verifiable credentials and consent, so that people and organisations actually own and control their data.
 
+Member of the Technical Work Sub-Group, European Commission (DG CNECT), established to assess the technical foundations of the European Business Wallet (EBW). 
+
 _Lagom, open standards, real pilots, make-it-happen._
 
 ### What I work on
