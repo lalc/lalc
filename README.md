@@ -23,7 +23,7 @@ _Lagom, open standards, real pilots, make-it-happen._
 
 ### EU Large-Scale Pilots and initiatives
 
-- [WE BUILD](https://github.com/webuild-consortium): Wallet-Enabled Business and Identity Linked Demonstrators, the EUDI Wallet and EBW Large-Scale Pilot with 180+ organisations across 27 countries ([webuildconsortium.eu](https://www.webuildconsortium.eu/))
+- [WE BUILD](https://github.com/webuild-consortium): Wallet-Enabled Business and Identity Linked Demonstrators, the EUDI Wallet and EBW Large-Scale Pilot with 180+ organisations across 27 countries
 - **mDL4EU**: mobile driving licences in national EUDI Wallets (ISO/IEC 18013-5 and 18013-7), co-funded by the Digital Europe Programme, with 24 Member States, from November 2026
 - [EWC](https://github.com/EWC-consortium): EU Digital Identity Wallet Consortium (completed 2025). Maintained the EWC RFCs and supported wallet interoperability and the EWC test bed
 - [CRANE PCP](https://crane-pcp.eu/): cross-border health data with wallets, piloted in Sweden, Norway and Spain. iGrant.io led the consortium (completed March 2026)
